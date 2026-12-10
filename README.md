@@ -1,15 +1,6 @@
 # Customer Churn Prediction
 
-
-<p align="center">
-  <img src="assets/project-overview.svg" alt="customer churn prediction project overview" width="100%">
-</p>
-
-
-<p align="center">
-  <img src="assets/project-overview.svg" alt="customer churn prediction project overview" width="100%">
-</p>
-
+![customer churn prediction project overview](https://raw.githubusercontent.com/chaituuu007/customer-churn-prediction/main/assets/project-overview.svg)
 This repository contains two learning workflows for exploring customer churn:
 
 1. A notebook at the repository root demonstrating a Logistic Regression classification workflow.
