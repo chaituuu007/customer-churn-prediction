@@ -37,6 +37,8 @@ The supplied dataset contains only 15 rows. Therefore, the evaluation metrics ca
 - `outputs/confusion_matrix.png`
 
 ## How to run
+
+Run these commands from inside the `Customer_Churn_Prediction_Project` directory.
 ```bash
 pip install -r requirements.txt
 python src/churn_model.py
